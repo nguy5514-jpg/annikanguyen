@@ -1,0 +1,22 @@
+h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+    margin: auto;
+    padding: auto;
+    
+}
+
+img {
+    height: 300px;
+    width: 200px;
+}
+
+ul {
+    list-style-type: none;
+    margin: auto;
+    padding: auto;
+    display: flex;
+    text-decoration: none;
+    color: deeppink;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
